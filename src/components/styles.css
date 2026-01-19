@@ -1,0 +1,49 @@
+/* Overall */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+   background: url("../assets/logo1.jpg") center/cover no-repeat;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1f2937; /* dark slate */
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #ffffff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background-color: #374151;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #6366f1; /* classy indigo */
+  transform: translateY(-2px);
+}
+
+/* Page content */
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+   background: url("../assets/logo1.jpg") center/cover no-repeat;
+}
+
+.page h1 {
+  font-size: 36px;
+  color: #1f2937;
+  background-color: #ffffff;
+  padding: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+   background: url("../assets/logo1.jpg") center/cover no-repeat;
+}
